@@ -5,7 +5,7 @@ def garden_operations(operation_number: int) -> None:
         10/0
     if operation_number == 2:
         open("/non/existent/file", 'r')
-    if operation_number == 2:
+    if operation_number == 3:
         "a" + 10
 
 
