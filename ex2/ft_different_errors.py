@@ -1,16 +1,16 @@
-def garden_operations(operation_number: str) -> None:
-    if operation_number == '0':
+def garden_operations(operation_number: int) -> None:
+    if operation_number == 0:
         int('abc')
-    if operation_number == '1':
+    if operation_number == 1:
         10/0
-    if operation_number == '2':
+    if operation_number == 2:
         open("/non/existent/file", 'r')
-    if operation_number == '3':
+    if operation_number == 2:
         "a" + 10
 
 
 def test_error_types() -> None:
-    for i in ('0', '1', '2', '3', '4'):
+    for i in (0, 1, 2, 3, 4):
         try:
             print(f"Testing operation {i}...")
             garden_operations(i)
